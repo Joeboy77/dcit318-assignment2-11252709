@@ -1,0 +1,14 @@
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/bin/Debug/net9.0/ASS2
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/bin/Debug/net9.0/ASS2.deps.json
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/bin/Debug/net9.0/ASS2.runtimeconfig.json
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/bin/Debug/net9.0/ASS2.dll
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/bin/Debug/net9.0/ASS2.pdb
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.AssemblyInfoInputs.cache
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.AssemblyInfo.cs
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.dll
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/refint/ASS2.dll
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.pdb
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ASS2.genruntimeconfig.cache
+/Users/user/Desktop/academics/DCIT318/ASS2/ASS2/obj/Debug/net9.0/ref/ASS2.dll
